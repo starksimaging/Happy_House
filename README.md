@@ -57,6 +57,12 @@ HappyHouse/
 ## Admin username: jonstarks
 ## password: mythx1138
 
+## Push to Github
+
+git add .
+git commit -m "Added cart system"
+git push
+
 ## Setup
 
 This project uses the existing Conda environment named `myworld_env`.
