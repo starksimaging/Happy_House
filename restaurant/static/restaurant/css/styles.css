@@ -1,0 +1,137 @@
+:root {
+    --happy-red: #b72025;
+    --happy-dark-red: #7f1015;
+    --happy-black: #15110f;
+    --happy-gold: #f2c14e;
+    --happy-cream: #fff8ec;
+}
+
+body {
+    color: var(--happy-black);
+    background:
+        radial-gradient(circle at top left, rgba(242, 193, 78, 0.18), transparent 32rem),
+        linear-gradient(180deg, #fffaf0 0%, #ffffff 48%, #fff7e6 100%);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar,
+footer {
+    background-color: var(--happy-black);
+}
+
+.navbar-brand {
+    color: var(--happy-gold);
+}
+
+.navbar-brand:hover,
+.nav-link:hover {
+    color: var(--happy-gold);
+}
+
+.hero-section {
+    background:
+        linear-gradient(90deg, rgba(21, 17, 15, 0.92), rgba(127, 16, 21, 0.78)),
+        url("https://images.unsplash.com/photo-1543353071-10c8ba85a904?auto=format&fit=crop&w=1800&q=80");
+    background-position: center;
+    background-size: cover;
+}
+
+.min-vh-75 {
+    min-height: 75vh;
+}
+
+.eyebrow,
+.section-label {
+    color: var(--happy-red);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0;
+    text-transform: uppercase;
+}
+
+.text-gold {
+    color: var(--happy-gold);
+}
+
+.section-padding {
+    padding: 5rem 0;
+}
+
+.btn-gold {
+    background-color: var(--happy-gold);
+    border-color: var(--happy-gold);
+    color: var(--happy-black);
+    font-weight: 700;
+}
+
+.btn-gold:hover {
+    background-color: #ffd66f;
+    border-color: #ffd66f;
+    color: var(--happy-black);
+}
+
+.dish-card {
+    border: 0;
+    border-radius: 8px;
+    box-shadow: 0 1rem 2rem rgba(21, 17, 15, 0.1);
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dish-card:hover {
+    box-shadow: 0 1.25rem 2.5rem rgba(21, 17, 15, 0.18);
+    transform: translateY(-6px);
+}
+
+.dish-card img {
+    height: 230px;
+    object-fit: cover;
+}
+
+.card-title {
+    color: var(--happy-dark-red);
+}
+
+.about-section {
+    background-color: var(--happy-cream);
+    border-block: 1px solid rgba(183, 32, 37, 0.12);
+}
+
+.info-panel {
+    background-color: #ffffff;
+    border-left: 5px solid var(--happy-red);
+    border-radius: 8px;
+    box-shadow: 0 0.75rem 1.5rem rgba(21, 17, 15, 0.08);
+    padding: 2rem;
+}
+
+.cart-panel {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 0.75rem 1.5rem rgba(21, 17, 15, 0.08);
+    padding: 1.5rem;
+}
+
+.table thead th {
+    color: var(--happy-dark-red);
+}
+
+.contact-section {
+    background:
+        linear-gradient(135deg, rgba(127, 16, 21, 0.95), rgba(21, 17, 15, 0.96)),
+        radial-gradient(circle at top right, rgba(242, 193, 78, 0.25), transparent 24rem);
+}
+
+@media (max-width: 767.98px) {
+    .section-padding {
+        padding: 3.5rem 0;
+    }
+
+    .hero-section {
+        text-align: center;
+    }
+
+    .hero-section .display-3 {
+        font-size: 2.75rem;
+    }
+}

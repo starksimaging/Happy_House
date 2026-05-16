@@ -1,0 +1,147 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Happy House Chinese Restaurant</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'restaurant/css/styles.css' %}">
+</head>
+<body>
+    <!-- Navigation gives visitors quick access to each homepage section. -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="{% url 'restaurant:home' %}">Happy House</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="{% url 'restaurant:menu' %}">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="{% url 'restaurant:cart' %}">Cart</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#dishes">Dishes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#hours">Hours</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero section introduces the restaurant and primary action. -->
+        <section class="hero-section text-white">
+            <div class="container py-5">
+                <div class="row align-items-center min-vh-75">
+                    <div class="col-lg-7">
+                        <p class="eyebrow mb-3">Fresh Chinese Cuisine</p>
+                        <h1 class="display-3 fw-bold">Welcome to Happy House</h1>
+                        <p class="lead my-4">
+                            Warm hospitality, bold flavors, and comforting favorites made fresh for family dinners,
+                            quick lunches, and cozy nights in.
+                        </p>
+                        <a class="btn btn-gold btn-lg" href="{% url 'restaurant:menu' %}">View Menu</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="dishes" class="section-padding">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <p class="section-label">Customer Favorites</p>
+                    <h2 class="fw-bold">Featured Dishes</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card dish-card h-100">
+                            <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=80" class="card-img-top" alt="General Tso chicken with rice">
+                            <div class="card-body">
+                                <h3 class="h5 card-title">General Tso's Chicken</h3>
+                                <p class="card-text">Crispy chicken tossed in a sweet, tangy, and lightly spicy house sauce.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card dish-card h-100">
+                            <img src="https://images.unsplash.com/photo-1555126634-323283e090fa?auto=format&fit=crop&w=900&q=80" class="card-img-top" alt="Noodles with vegetables">
+                            <div class="card-body">
+                                <h3 class="h5 card-title">Lo Mein</h3>
+                                <p class="card-text">Soft noodles wok-tossed with vegetables, savory sauce, and your choice of protein.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card dish-card h-100">
+                            <img src="https://images.unsplash.com/photo-1608039755401-742074f0548d?auto=format&fit=crop&w=900&q=80" class="card-img-top" alt="Fresh dumplings on a plate">
+                            <div class="card-body">
+                                <h3 class="h5 card-title">Steamed Dumplings</h3>
+                                <p class="card-text">Tender dumplings filled with seasoned pork and vegetables, served with dipping sauce.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-6">
+                        <p class="section-label">Our Story</p>
+                        <h2 class="fw-bold">A neighborhood place for classic Chinese comfort food.</h2>
+                    </div>
+                    <div class="col-lg-6">
+                        <p class="mb-0">
+                            Happy House is built around friendly service, generous portions, and recipes that feel
+                            familiar in the best way. From quick takeout to relaxed dine-in meals, every dish is made
+                            to bring a little warmth to your day.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="hours" class="section-padding">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="info-panel h-100">
+                            <h2 class="h4 fw-bold">Hours</h2>
+                            <p class="mb-2">Monday - Thursday: 11:00 AM - 9:00 PM</p>
+                            <p class="mb-2">Friday - Saturday: 11:00 AM - 10:00 PM</p>
+                            <p class="mb-0">Sunday: 12:00 PM - 9:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="info-panel h-100">
+                            <h2 class="h4 fw-bold">Location</h2>
+                            <p class="mb-2">123 Golden Dragon Avenue</p>
+                            <p class="mb-2">Your Town, ST 12345</p>
+                            <p class="mb-0">Dine in, takeout, and pickup available.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section section-padding text-white">
+            <div class="container text-center">
+                <p class="section-label text-gold">Visit Us</p>
+                <h2 class="fw-bold">Ready for something delicious?</h2>
+                <p class="lead mb-4">Call ahead for pickup or stop by for a fresh, satisfying meal.</p>
+                <a class="btn btn-gold btn-lg" href="tel:5551234567">(555) 123-4567</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-4 text-center text-white">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 Happy House Chinese Restaurant. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
